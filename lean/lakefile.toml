@@ -1,0 +1,12 @@
+name = "super_ym"
+version = "0.1.0"
+defaultTargets = ["SuperYM"]
+
+[[lean_lib]]
+name = "SuperYM"
+
+[[require]]
+name = "bootstrap_B"
+git = "https://github.com/yang-mills-group/OpenAI-QCD-20261104.git"
+rev = "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7"
+subDir = "proof"
